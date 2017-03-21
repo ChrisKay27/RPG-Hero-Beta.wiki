@@ -18,7 +18,7 @@ _If this monster is provided with the game (built in) then you cannot edit it as
 + Intelligence - Affects magic damage
 + MinGoldDropped & MaxGoldDropped - When the monster dies, the gold dropped will be between these two values. For best results, make minGoldDropped less than MaxGoldDropped and greater than 0.
 
-+ROF - Rate of Fire, this is the monster's attack speed
++ ROF - Rate of Fire, this is the monster's attack speed
 
 ### **Loot**
 The chance that each item of loot is dropped is controlled from the item itself, found on the Items panel
