@@ -8,6 +8,8 @@ You can then edit its properties on the right.
 ### **Save a copy**
 _If this monster is provided with the game (built in) then you cannot edit it as other games will use this standard monster definition. You can, however, save a copy of it and edit the copy._
 
+![](https://github.com/ChrisKay27/RPG-Hero-Beta/blob/master/docs/images/SaveACopy.png)
+
 ### **Properties**
 + Armor - Armor reduces damage, the more things attacking something at once the less effective their armor is. 
 + WeaponType - This only affects how the weapon shows up on the creature.
