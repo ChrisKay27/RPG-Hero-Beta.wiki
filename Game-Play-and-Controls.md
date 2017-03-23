@@ -1,6 +1,6 @@
 ![Game Panel](https://github.com/ChrisKay27/RPG-Hero-Beta/blob/master/docs/images/Meteors.png?raw=true)
 Basic movement:
-    You can move your character with the ![wasd keys](https://img.clipartfest.com/e850c93e46c5904f1cd2141a5ed85071_or-arrow-keys-rotate-canvas-wasd-key-clipart_288-187.png) keys.
+    You can move your character with the ![wasd keys](https://github.com/ChrisKay27/RPG-Hero-Beta/blob/master/docs/images/wasd%20keys.png) keys.
 
 To talk to an NPC:
     Right click on the NPC and select 'Hey, what's up?'
