@@ -7,6 +7,9 @@ As you level up the strength of creatures around you will grow with you. This al
 # Monsters
 Monsters are set to be either: Very Weak, Weak, Medium, Medium-Strong, Strong, Very Strong, Legendary, or God
 
+Monsters can also be set to have: No Armor, Low Armor, Medium Armor, High Armor, or Very High Armor
+Monsters can also be set to do: Low Damage, Medium Damage, High Damage, Very High Damage,
+
 Monster's attack, defense, health, experience, and loot will increase as you level up.
 
 
