@@ -7,7 +7,7 @@ Monsters' armor, damage, health, experience, and loot will increase as you level
 
 Monsters are set to be either: Very Weak, Weak, Medium, Medium-Strong, Strong, Very Strong, Legendary, or God
 
-Monster's armor, damage, health, experience, and loot can be set to: Very Low, Low, Medium-Low, Medium, Medium-High, High, or Very High to further tune their strength.
+Monster's armor, damage, health, experience, and loot can be set to: None, Very Low, Low, Medium-Low, Medium, Medium-High, High, or Very High to further tune their strength.
 
 
 ***
