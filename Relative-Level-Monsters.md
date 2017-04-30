@@ -3,7 +3,7 @@ As you level up the strength of creatures around you will grow with you. This al
 ***
 
 # Monsters
-Monster's attack, armor, health, experience, and loot will increase as you level up.
+Monsters' armor, damage, health, experience, and loot will increase as you level up.
 
 Monsters are set to be either: Very Weak, Weak, Medium, Medium-Strong, Strong, Very Strong, Legendary, or God
 
