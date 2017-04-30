@@ -10,7 +10,7 @@ Monsters are set to be either: Very Weak, Weak, Medium, Medium-Strong, Strong, V
 Monsters can also be set to have: No Armor, Low Armor, Medium Armor, High Armor, or Very High Armor
 Monsters can also be set to do: Low Damage, Medium Damage, High Damage, or Very High Damage
 
-Monster's attack, defense, health, experience, and loot will increase as you level up.
+Monster's attack, armor, health, experience, and loot will increase as you level up.
 
 
 
