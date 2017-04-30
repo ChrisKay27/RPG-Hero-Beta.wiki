@@ -6,10 +6,10 @@
 Monsters' armor, damage, health, experience, and loot will increase as you level up.
 
 ## Class
-Monsters 'class' are set to be either: Very Weak, Weak, Medium, Medium-Strong, Strong, Very Strong, Legendary, or God
+Monsters' 'class' are set to be either: Very Weak, Weak, Medium, Medium-Strong, Strong, Very Strong, Legendary, or God
 
 ## Modifiers
-Monster's armor, damage, health, experience, and loot can be set to: None, Very Low, Low, Medium-Low, Medium, Medium-High, High, or Very High to further tune their strength.
+Monsters' armor, damage, health, experience, and loot can be set to: None, Very Low, Low, Medium-Low, Medium, Medium-High, High, or Very High to further tune their strength.
 
 ## Loot
 The number of items dropped by a monster as well as the strength of the items is determined by the 'class' the monster is in as well as the loot modifier.
