@@ -5,7 +5,7 @@ As you level up the strength of creatures around you will grow with you. This al
 
 
 # Monsters
-Monsters are set to be either: Very Weak, Weak, Medium, Medium-Strong, Strong, Very Strong, Legendary, God
+Monsters are set to be either: Very Weak, Weak, Medium, Medium-Strong, Strong, Very Strong, Legendary, or God
 
 Monster's attack, defense, health, experience, and loot will increase as you level up.
 
