@@ -15,6 +15,10 @@ _Right mouse button_: Can walk there
 _Middle button_: Turns off this brush  
 You can draw which tiles you can walk on with the 'Draw unwalkable tiles' checkbox.
 
+## Casts Shadows  
+This will set tiles that are *not walkable* to cast shadows.  
+Tiles that you can walk on are not able to cast shadows.  
+
 ## **Display Layer**  
 This toggle will change which layers are drawn. This should help you find tiles are on incorrect layers.
 
