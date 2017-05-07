@@ -1,8 +1,8 @@
-The toolbar in the editor has many brushes and toggles to help make game making easier.
+The toolbar in the editor has many brushes and toggles to help make game making easier.  
 
 *General*
-A brush is used to paint properties onto objects in the game.
-_Middle button_: Clears the current brush
+A brush is used to paint properties onto objects in the game.  
+_Middle button_: Clears the current brush  
 
 
 **Eraser**
